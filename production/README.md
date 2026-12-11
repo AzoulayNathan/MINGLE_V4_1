@@ -1,0 +1,5 @@
+# Socle PostgreSQL / Supabase — non activé
+
+`supabase/migrations/001_core.sql` est une **première migration SQL à relire et tester sur un projet Supabase jetable**. Elle ne constitue pas un backend de production complet. Elle définit les principales entités, les contraintes d'intégrité et une politique de refus par défaut. Les écritures et les opérations sensibles doivent passer par l'API métier, avec authentification, rôles, tests RLS et transactions. Aucune clé ni connexion externe n'est fournie. La version locale continue d'utiliser SQLite ; ne pas pointer le serveur de démo sur PostgreSQL. 
+
+Le dépôt conserve le contrat cible et le prompt d'implémentation. Ne jamais activer les paiements ou publier les données démo. Les droits, les fonctions SQL de réservation et d'expiration, l'authentification Supabase, Stripe Checkout, les webhooks, Resend, les jobs, les exports réglementaires et la procédure de restauration doivent être finalisés dans la branche production. Les données de démonstration sont fictives et ne sont pas à migrer en production.

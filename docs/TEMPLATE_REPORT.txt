@@ -1,0 +1,3 @@
+7 template smoke checks OK (no browser layout or interactions tested)
+
+Chromium: net::ERR_BLOCKED_BY_ADMINISTRATOR — aucun test navigateur validé.

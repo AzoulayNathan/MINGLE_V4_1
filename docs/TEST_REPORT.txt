@@ -1,0 +1,11 @@
+test_01_catalogue (__main__.Integration.test_01_catalogue) ... ok
+test_02_auth_and_permissions (__main__.Integration.test_02_auth_and_permissions) ... ok
+test_03_signup_profile_favorite (__main__.Integration.test_03_signup_profile_favorite) ... ok
+test_04_purchase_scan_refund (__main__.Integration.test_04_purchase_scan_refund) ... ok
+test_05_event_admin_and_race (__main__.Integration.test_05_event_admin_and_race) ... ok
+test_06_studio_records (__main__.Integration.test_06_studio_records) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.321s
+
+OK

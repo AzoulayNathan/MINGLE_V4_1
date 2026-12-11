@@ -1,0 +1,7 @@
+OK signup persist
+shell needle found - rewriting
+OK demo-ribbon shell
+OK payment sim language present
+OK DM Sans Google Fonts OFL
+OK ribbon css
+OK ASSETS_LICENSES_V41.md

@@ -1,0 +1,11 @@
+SUPABASE_URL: à renseigner
+SUPABASE_ANON_KEY: à renseigner
+SUPABASE_SERVICE_ROLE_KEY: à renseigner
+DATABASE_URL: à renseigner
+STRIPE_SECRET_KEY: à renseigner
+STRIPE_WEBHOOK_SECRET: à renseigner
+RESEND_API_KEY: à renseigner
+EMAIL_FROM: à renseigner
+PUBLIC_BASE_URL: à renseigner
+9 variables à renseigner. La démo fonctionne sans elles.
+Production NON activée par cet outil.

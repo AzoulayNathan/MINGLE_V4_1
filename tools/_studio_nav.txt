@@ -1,0 +1,21 @@
+sidebar idx=52323 count=1
+studio-main idx=53125 count=1
+studioPage( idx=40972 count=3
+/studio/ idx=42986 count=7
+Clients & ventes idx=52435 count=1
+Communication idx=52505 count=1
+Organisation idx=52570 count=1
+
+studio shell 52282
+shell(`<div class="studio"><aside class="sidebar"><h2>MINGLE Studio</h2>${[['Pilotage','home',['home']],['Sorties','events',['events','participants']],['Clients & ventes','orders',['orders','members','promos','finance']],['Communication','marketing',['marketing','content','contacts']],['Organisation','team',['partners','team','solidarity','audit']]].map(([label,defaultKey,keys],i)=>`<details class="studio-section" ${keys.includes(tab)?'open':''}><summary><span class="studio-index">0${i+1}</span>${label}<span class="studio-chevron">⌄</span></summary><div>${studioTabs.filter(([k])=>keys.includes(k)).map(([k,t])=>`<a class="${tab===k?'active':''}" ${tab===k?'aria-current="page"':''} href="/studio/${k}">${k==='events'?'Toutes les sorties':k==='home'?'Vue d’ensemble':t}</a>`).join('')}</div></details>`).join('')}</aside><section class="studio-main"><h1>${studioTabs.find(x=>x[0]===tab)[1]}</h1>${scopeBar}${body}</section></div>`)}
+function parisLocal(value){const d=new Date(value);if(!Number.isFinite(d.getTime()))return '';const p=Object.fromEntries(new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d).map(x=>[x.type,x.value]));return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`}
+function parisISO(value){if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(value))throw Error('Date invalide.');const naive=Date.parse(value+'Z');for(const off of [1,2]){const d=new Date(naive-off*3600000);if(parisLocal(d)===value)return d.toISOString()}throw Error('Horaire inexistant en heure de Paris.')}
+function editEvent(e={},duplicate=false){const d=duplicate?{...e,id:'',status:'draft',title:e.title+' — copie'}:e;modal(d.id?'Modifier la sortie':'Créer une sortie',`<form class="stack" data-form="event" data-id="${esc(d.id||'')}">${field('Titre','title',d.title,'text','required')}<div class="grid2">${selectfield('Catégorie','category',categories.map(x=>x[0]),d.category||categories[0][0])}${selectfield('Univers','pillar',['Rencontrer','Partager','Créer','Explorer','S’évader','S’engager'],d.pillar||'Rencontrer')}${field('Ville','city',d.city||'Paris','text','required')}${field('Quartier / lieu','location',d.location,'text','required')}${field('Date et heure (Paris)','date',parisLocal(d.date||'2027-04-01T19:00:00+02:00'),'datetime-local','required')}${field('Tarif (€)','price',(d.price||0)/100,'number','required min="0" step="0.01"')}${field('Capacité','capacity',d.capaci
+
+studio routes ['/studio/events', '/studio/finance', '/studio/marketing', '/studio/participants', '/studio/team']
+
+studio-main context:
+ive':''}" ${tab===k?'aria-current="page"':''} href="/studio/${k}">${k==='events'?'Toutes les sorties':k==='home'?'Vue d’ensemble':t}</a>`).join('')}</div></details>`).join('')}</aside><section class="studio-main"><h1>${studioTabs.find(x=>x[0]===tab)[1]}</h1>${scopeBar}${body}</section></div>`)}
+function parisLocal(value){const d=new Date(value);if(!Number.isFinite(d.getTime()))return '';const p=Object.fromEntries(new Intl.DateTimeFormat('fr-FR',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(d).map(x=>[x.type,x.value]));return `${p.year}-${p.month}-${p.day}T${p.hour}:${p.minute}`}
+function parisISO(value){if(!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(value))throw Error('Date invalide.');const naive=Date.parse(value+'Z');for(const off of [1,2]){const d=new Date(naive-off*3600000);if(parisLocal(d)===value)return d.toISOString()}throw Error('Horaire inexistant en heure de Paris.')}
+function editEvent(e={},d

@@ -1,0 +1,4 @@
+OK editorialSpecs deepened
+OK aside render
+FAIL signup pattern
+OK aside css

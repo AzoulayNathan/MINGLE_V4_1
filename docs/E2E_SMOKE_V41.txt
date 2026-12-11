@@ -1,0 +1,36 @@
+PASS	health	{"mode": "demo", "version": "3.0", "ok": true}
+PASS	page /	status=200 len=1192
+PASS	page /experiences	status=200 len=1192
+PASS	page /concept	status=200 len=1192
+PASS	page /communaute	status=200 len=1192
+PASS	page /solidaire	status=200 len=1192
+PASS	page /inscription	status=200 len=1192
+PASS	page /connexion	status=200 len=1192
+PASS	page /faq	status=200 len=1192
+PASS	page /contact	status=200 len=1192
+PASS	page /demo	status=200 len=1192
+PASS	page /app	status=200 len=1192
+PASS	asset /assets/editorial-concept.svg	status=200 len=1269
+PASS	asset /assets/editorial-community.svg	status=200 len=1264
+PASS	asset /assets/editorial-solidarity.svg	status=200 len=949
+PASS	asset /assets/poster-apero-rooftop.svg	status=200 len=1691
+PASS	asset /assets/hero.webp	status=200 len=247914
+PASS	asset /signature.js	status=200 len=13835
+PASS	asset /signature.css	status=200 len=84279
+PASS	asset /app.js	status=200 len=92050
+PASS	api events	
+PASS	events seeded	24
+PASS	filter city+category	n=24
+PASS	studio login	{'id': 'BcRhF39IP7w4s3EIx-GLJbuF', 'email': 'studio@mingle.local', 'role': 'admin', 'profile': {'fir
+PASS	studio payload	status=200
+PASS	wizard 7 steps	
+PASS	questionnaire social/zones/visibility	
+PASS	editorial aside distinct	
+PASS	demo ribbon	
+PASS	poster cover	
+PASS	5 studio families	
+PASS	story is-in once	
+PASS	reduced motion	
+PASS	brand colors	
+
+TOTAL 34  FAIL 0

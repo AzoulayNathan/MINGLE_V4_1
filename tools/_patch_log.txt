@@ -1,0 +1,13 @@
+OK hero-alt
+OK questionnaire-style-cdc
+OK questionnaire-privacy-notifs
+OK editorial-concept-lead
+OK editorial-community-lead
+OK editorial-solidaire-lead
+OK editEvent-wizard
+OK wizard-actions already
+event-handler-chunk:if(act==='event'){await api('studio/event',{...d,id,date:parisISO(d.date),price:Math.round(Number(d.price)*100),capacity:Number(d.capacity),questions:JSON.stringify(d.questions.split('\n').map(x=>x.tr
+PARTIAL no api event call found
+OK cover-poster-prefix
+OK wizard+story CSS
+SKIP story is-in not applied

@@ -1,0 +1,63 @@
+1440 Accueil {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Catalogue {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Fiche sortie {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Inscription {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Réservation {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Membre · accueil {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Membre · billets {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Membre · historique {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Membre · favoris {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Membre · profil {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Membre · notifications {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · dashboard {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · sorties {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · participants & scan {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · commandes {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · CRM {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · promos {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · finance {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · marketing {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · partenaires {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · équipe {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · solidaire {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · contenus {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · contact {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Studio · journal {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Application mobile {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Guides SEO {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Guide éditorial {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Démonstrations {'heading': True, 'overflow': False, 'failedImages': 0}
+1440 Membre · QR billet {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Accueil {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Catalogue {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Fiche sortie {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Inscription {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Réservation {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Membre · accueil {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Membre · billets {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Membre · historique {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Membre · favoris {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Membre · profil {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Membre · notifications {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · dashboard {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · sorties {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · participants & scan {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · commandes {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · CRM {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · promos {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · finance {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · marketing {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · partenaires {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · équipe {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · solidaire {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · contenus {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · contact {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Studio · journal {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Application mobile {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Guides SEO {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Guide éditorial {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Démonstrations {'heading': True, 'overflow': False, 'failedImages': 0}
+390 Membre · QR billet {'heading': True, 'overflow': False, 'failedImages': 0}
+SUMMARY: 60 render checks; 0 layout flags; 0 JS errors; intro replay and skip passed.
+FLAGS: []
+ERRORS: []
